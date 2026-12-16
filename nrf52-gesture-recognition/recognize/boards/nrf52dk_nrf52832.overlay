@@ -1,0 +1,24 @@
+/*
+ * IIS2DH (STEVAL-MKI168V1) on the Arduino-header I2C of the nRF52 DK:
+ * SDA P0.26, SCL P0.27. CS to VDD (I2C mode) and SDO to GND: address 0x18.
+ */
+&pinctrl {
+	i2c0_default: i2c0_default {
+		group1 {
+			psels = <NRF_PSEL(TWIM_SDA, 0, 26)>,
+				<NRF_PSEL(TWIM_SCL, 0, 27)>;
+			/* Internal pull-ups, in case the adapter board has none */
+			bias-pull-up;
+		};
+	};
+};
+
+&arduino_i2c {
+	status = "okay";
+	clock-frequency = <I2C_BITRATE_FAST>;
+
+	accelerometer: iis2dh@18 {
+		compatible = "st,iis2dh";
+		reg = <0x18>;
+	};
+};
