@@ -1,0 +1,6 @@
+/* Status LED: on while a phone is connected. */
+/ {
+	aliases {
+		status-led = &led1;
+	};
+};

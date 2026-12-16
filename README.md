@@ -6,9 +6,10 @@ everything needed to build and run the example.
 
 | Folder | Topic | Hardware |
 | --- | --- | --- |
+| [`nrf-ble-sensor`](nrf-ble-sensor) | Bluetooth LE temperature sensor: GATT, notifications, connection parameters | nRF52 DK, nRF52840 DK, nRF54L15 DK |
 | [`nrf52-gesture-recognition`](nrf52-gesture-recognition) | Gesture recognition with TensorFlow Lite Micro and Zephyr | nRF52 DK, IIS2DH accelerometer |
 
-Each example is tagged with the toolchain version it was tested with, so the
-code linked from an article stays the same as the one it describes.
+Articles link to a fixed commit, so the code they point to stays the same as
+the one they describe.
 
 Code is released under the [MIT License](LICENSE).
