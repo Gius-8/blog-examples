@@ -1,0 +1,11 @@
+/* Status LED: on while a phone is connected. */
+/ {
+	aliases {
+		status-led = &led1;
+	};
+};
+
+/* The temperature sensor is disabled in the SoC devicetree: enable it. */
+&temp {
+	status = "okay";
+};

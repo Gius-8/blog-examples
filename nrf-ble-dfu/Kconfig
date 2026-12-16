@@ -1,0 +1,14 @@
+menu "BLE sensor"
+
+config BLE_SENSOR_PERIOD_S
+	int "Default measurement period (s)"
+	range 1 3600
+	default 5
+
+module = BLE_SENSOR
+module-str = ble_sensor
+source "subsys/logging/Kconfig.template.log_config"
+
+endmenu
+
+source "Kconfig.zephyr"
