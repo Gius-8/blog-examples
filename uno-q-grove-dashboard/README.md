@@ -66,8 +66,9 @@ The sketch prints one line every two seconds on the Monitor, for example
 - **LED round trip:** `Bridge.call` takes about 7 ms; most of the time shown
   on the page is the Wi-Fi network. On the test network a plain ping from a
   computer to the board took between 4 and 211 ms.
-- **OLED:** with the U8g2 defaults the display was very dim; the sketch sets
-  the highest contrast, charge pump voltage, pre-charge, VCOMH level and
-  display clock of the SSD1315.
+- **OLED:** with the U8g2 defaults the display was very dim. The sketch sets
+  the highest contrast, pre-charge, VCOMH level and display clock, and a
+  charge pump value (`0x95`) higher than the `0x14` used by U8g2. I could not
+  find the official SSD1315 command table to confirm the voltage it selects.
 - `assets/libs/socket.io.min.js` is the Socket.IO 4.8.1 client (MIT License),
   the same file App Lab examples ship with.

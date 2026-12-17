@@ -112,7 +112,7 @@ void setup() {
   bmpReady = i2cDevicePresent(BMP280_I2C_ADDRESS) && bmp.init();
   oled.begin();
   oled.setContrast(255);
-  oled.sendF("ca", 0x8D, 0x95);  // charge pump on, 9 V (SSD1315)
+  oled.sendF("ca", 0x8D, 0x95);  // charge pump on, higher setting than the 0x14 of U8g2
   oled.sendF("ca", 0xD9, 0xF1);  // longest pre-charge phase 2
   oled.sendF("ca", 0xDB, 0x40);  // highest VCOMH deselect level
   oled.sendF("ca", 0xD5, 0xF0);  // fastest display clock
