@@ -1,0 +1,6 @@
+name: grove-dashboard
+icon: 🌡️
+description: Grove Beginner Kit sensors read by the STM32U585 and shown on a live web page.
+bricks:
+  - arduino:web_ui
+  - arduino:dbstorage_tsstore

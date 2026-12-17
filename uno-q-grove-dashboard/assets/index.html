@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>UNO Q · Grove dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Grove dashboard</h1>
+    <p id="status">connecting…</p>
+  </header>
+  <main id="cards"></main>
+  <section class="control">
+    <button id="led" type="button" aria-pressed="false">Turn the LED on</button>
+    <span id="led-time"></span>
+  </section>
+  <footer>Arduino UNO Q · STM32U585 reads the sensors, Linux serves this page · last 15 minutes</footer>
+  <script src="libs/socket.io.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
